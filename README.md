@@ -20,7 +20,7 @@ This repository provides a reproducible benchmark testing whether **blind calibr
 ## Benchmark Results
 ![Benchmark Results](eni_csp_final_benchmark.png)
 
-*Values reported as `Mean ± SD (%)` across $N=10$ subjects; `c1%` denotes mean predicted Class 1 share; two-sided paired Wilcoxon signed-rank test compares `ENI-CSP` against `Zero-Mask`.*
+*Values reported as `Mean ± SD (%)` across N=10 subjects; `c1%` denotes mean predicted Class 1 share; two-sided paired Wilcoxon signed-rank test compares `ENI-CSP` against `Zero-Mask`.*
 
 | 4/8 Failure Severity | Std CSP-SNN (`c1%`) | Zero-Mask (`c1%`) | Ch-Dropout (`c1%`) | Associative ENI-CSP (`c1%`) | Wilcoxon $p$ (`ENI` vs `Mask`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
